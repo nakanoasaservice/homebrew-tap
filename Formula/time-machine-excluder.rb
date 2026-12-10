@@ -1,8 +1,8 @@
 class TimeMachineExcluder < Formula
   desc "Keeps dependency and build directories out of Time Machine backups"
   homepage "https://github.com/nakanoasaservice/time-machine-excluder"
-  url "https://github.com/nakanoasaservice/time-machine-excluder/releases/download/v0.1.1/time-machine-excluder_0.1.1_darwin_universal.tar.gz"
-  sha256 "c0ad0e93120122a077b7e0a32e30ba2af04cc8f5c764d2cd548acff781772543"
+  url "https://github.com/nakanoasaservice/time-machine-excluder/releases/download/v0.2.0/time-machine-excluder_0.2.0_darwin_universal.tar.gz"
+  sha256 "9a301aa541a804731892942be279ba5c5ba77f666887a025a657d894ff75d15d"
   license "MIT"
 
   depends_on :macos
